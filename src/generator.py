@@ -8,9 +8,7 @@ from pydantic import BaseModel, ConfigDict
 from src.models import Call, Speaker, Turn, ViolationType
 
 # Policy constants (the rules in Step 4 will reuse these)
-ALLOWED_START_HOUR = 8     # calls may start from 08:00
-ALLOWED_END_HOUR = 19      # ...and must start before 19:00
-MAX_CALLS_PER_DAY = 3
+from src.policy import ALLOWED_END_HOUR, ALLOWED_START_HOUR, MAX_CALLS_PER_DAY
 
 VIOLATION_RATE = 0.35      # share of calls that contain at least one violation
 
